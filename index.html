@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hafiz Huzaifa Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="assets/IMG_4351.PNG">
+
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav>
+  <!-- Logo -->
+  <div class="brand">
+    <img src="assets/IMG_4351.PNG" alt="Logo" class="logo-img" />
+    <div class="name">
+      <span class="hafiz">Hafiz</span>
+      <span class="huzaifa">Huzaifa</span>
+    </div>
+  </div>
+
+  <!-- Hamburger Icon -->
+  <div class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Nav Links -->
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>
+          Hello <span class="highlight">,</span
+          ><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; it's me
+          <span class="highlight">Hafiz Huzaifa</span>
+        </h1>
+
+        <!-- Skills + Paragraph Box -->
+        <div class="skill-box">
+          <h2 id="skill-title"></h2>
+          <p id="skill-desc"></p>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View Projects</a>
+          <a
+            href="assets/Modern Minimalist CV Resume.pdf"
+            download=""
+            class="btn secondary"
+            >Download CV</a
+          >
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="assets/my2.jpg" alt="Hafiz Huzaifa" />
+      </div>
+    </section>
+    <!-- sakill -->
+    <section id="skills">
+      <h2>My Skills</h2>
+
+      <div class="skills-container">
+        <!-- Graphic Designer Wheel -->
+        <div class="skill-wheel">
+          <div class="center-skill">AS A Graphic Designer</div>
+          <div class="orbit">
+            <img
+              src="/assets/photshoop.7716d94e-8db9-4486-9ab0-d75bbad3039a"
+              alt="Photoshop"
+            />
+            <img src="/assets/canva.jpg" alt="Canva" />
+            <img src="/assets/ai.webp" alt="Illustrator" />
+          </div>
+        </div>
+
+        <!-- Front-end Developer Wheel -->
+        <div class="skill-wheel">
+          <div class="center-skill">AS A Front-end Developer</div>
+          <div class="orbit">
+            <img src="/assets/html.svg" alt="HTML" />
+            <img src="/assets/css.svg" alt="CSS" />
+            <img src="/assets/js.svg" alt="JavaScript" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Alag / Niche) -->
+    <section id="projects">
+      <h2 class="projects-heading">My Projects</h2>
+    </section>
+
+    <div class="projects-container">
+      <!-- Project 1 -->
+      <div class="project-card left hidden">
+        <div class="project-box">
+          <img src="/assets/project-1.jpg" alt="Project 1" />
+          <div class="project-info">
+            <h3>Graphic Designer PROJECT 01</h3>
+            <p>
+              Designed a professional logo and banner for a Quran Online
+              Academy, blending creativity with spiritual essence
+            </p>
+
+            <a href="assets/Photo 2.pdf" target="_blank"
+              ><button class="view-btn">View More</button></a
+            >
+          </div>
+          <div class="smoke"></div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card right hidden">
+        <div class="project-box">
+          <img src="assets/web1.png" alt="Project 2" />
+          <div class="project-info">
+            <h3>Front-end Developer PROJECT 01</h3>
+            <p>
+              Developed a responsive website for a Quran Online Academy to
+              enhance its online presence and student reach.
+            </p>
+            <a href="https://quranonlineacdemy.netlify.app" target="_blank"
+              ><button class="view-btn">View More</button></a
+            >
+          </div>
+          <div class="smoke"></div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card left hidden">
+        <div class="project-box">
+          <img src="assets/project3.jpg" alt="Project 3" />
+          <div class="project-info">
+            <h3>Graphic Designer PROJECT 02</h3>
+            <p>
+              Designed a modern logo and promotional banner for Sapsi Market
+              Online Store to strengthen its brand identity.
+            </p>
+            <a href="assets/Photo.pdf" target="_blank"
+              ><button class="view-btn">View More</button></a
+            >
+          </div>
+          <div class="smoke"></div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card right hidden">
+        <div class="project-box">
+          <img src="/assets/web2.jpg" alt="Project 4" />
+          <div class="project-info">
+            <h3>Front-end Developer PROJECT 02</h3>
+            <p>
+              Developed a responsive eCommerce website with a modern design to
+              enhance user shopping experience.
+            </p>
+            <a
+              href="https://huzaifaabbasi630.github.io/G-B-Fashion-Collection/"
+              target="_blank"
+              ><button class="view-btn">View More</button></a
+            >
+          </div>
+          <div class="smoke"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <h2 class="contact-heading">Are You Ready For Your Next Project?</h2>
+      <p class="contact-subtext">
+        Let’s work together and build something amazing that your users will
+        love.
+      </p>
+
+      <form class="contact-form" onsubmit="sendToWhatsApp(event)">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea
+          id="message"
+          placeholder="Your Message"
+          rows="5"
+          required
+        ></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Script -->
+    <script>
+      const skills = [
+        {
+          title: "Graphic Designer",
+          desc: "I design creative posters, logos, and modern layouts that visually communicate ideas with clarity.",
+        },
+        {
+          title: "Front - end Developer",
+          desc: "I build responsive, interactive, and user-friendly websites using modern web technologies.",
+        },
+        {
+          title: "Photographer",
+          desc: "I capture unique moments with artistic perspective, turning simple shots into memorable visuals.",
+        },
+      ];
+
+      let skillIndex = 0;
+      const skillTitle = document.getElementById("skill-title");
+      const skillDesc = document.getElementById("skill-desc");
+
+      function showSkill() {
+        // Pehle dono hide karo (lekin order maintain karo)
+        skillTitle.classList.remove("show");
+        skillDesc.classList.remove("show");
+        skillTitle.classList.add("hide");
+
+        setTimeout(() => {
+          skillDesc.classList.add("hide");
+        }, 300); // 0.3s delay se para hide
+
+        setTimeout(() => {
+          // Naya content inject karo
+          skillTitle.textContent = skills[skillIndex].title;
+          skillDesc.textContent = skills[skillIndex].desc;
+
+          // Pehle heading show
+          skillTitle.classList.remove("hide");
+          skillTitle.classList.add("show");
+
+          // Thoda delay ke baad paragraph show
+          setTimeout(() => {
+            skillDesc.classList.remove("hide");
+            skillDesc.classList.add("show");
+          }, 500);
+
+          // Next index ready karo
+          skillIndex = (skillIndex + 1) % skills.length;
+        }, 600); // wait for hide animation
+      }
+
+      // Start
+      showSkill();
+      setInterval(showSkill, 5000); // 5s me ek skill change hogi
+    </script>
+    <script>
+      const skillCards = document.querySelectorAll(".skill-card");
+
+      skillCards.forEach((card) => {
+        const sideBox = card.querySelector('[class^="skill-box"]');
+
+        // Click event listener
+        card.addEventListener("click", () => {
+          if (sideBox.style.width === "300px") {
+            // Box close
+            sideBox.style.width = "0";
+            sideBox.style.padding = "0";
+            sideBox.style.opacity = "0";
+          } else {
+            // Box open
+            sideBox.style.width = "300px";
+            sideBox.style.padding = "20px";
+            sideBox.style.opacity = "1";
+          }
+        });
+      });
+    </script>
+    <script>
+      const cards = document.querySelectorAll(".project-card");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show"); // Animate in
+            } else {
+              entry.target.classList.remove("show"); // Animate out when leaving
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+
+      cards.forEach((card) => observer.observe(card));
+    </script>
+    <script>
+      function sendToWhatsApp(event) {
+        event.preventDefault();
+
+        let name = document.getElementById("name").value;
+        let email = document.getElementById("email").value;
+        let message = document.getElementById("message").value;
+
+        let phoneNumber = "923213794233"; // <-- apna WhatsApp number yahan likho
+        let text = `Hello, my name is ${name}. My email is ${email}. Message: ${message}`;
+        let url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
+          text
+        )}`;
+
+        window.open(url, "_blank");
+      }
+    </script>
+   <script>
+  const hamburger = document.querySelector(".hamburger");
+  const navLinks = document.querySelector(".nav-links");
+
+  hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+    hamburger.classList.toggle("toggle");
+  });
+
+  // Close menu on link click
+  document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+      if(navLinks.classList.contains("active")){
+        navLinks.classList.remove("active");
+        hamburger.classList.remove("toggle");
+      }
+    });
+  });
+</script>
+
+  </body>
+</html>
